@@ -1,4 +1,3 @@
-# Using feature branch and pull requests
 
 This is a simple walkthrough of how to use a feature branch and pull requests. 
 So that you work with our [feature branch work follow](https://www.youtube.com/watch?v=Lj_jAFwofLs).
