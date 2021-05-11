@@ -1,21 +1,6 @@
 # Virtual gimbal-camera.
 
-This repository was developed by a team consisting of 8 students at Linköping University as their bachelor project.  
+## Background to the repository
+This repository was developed by a team consisting of 8 students at Linköping University as their bachelor project. They worked on behalf of the Swedish Sea Rescue Society to create software for one of their drones. The purpose of the drone was to aid personal when rescuing people at sea by scouting out the location and the surrondings before aid arrived. This in turn required the drone to be equipped with a camera, or more precisely a mechanical gimbal with a camera. However gimbal-system are battery-consuming, heavy and not so aerodynamic. Therefore the Swedish Sea Rescue Society asked the project team to investigate in other solutions where weight and optimization where of interest. Given a 180+ degree camera, an autopilot to the drone and a Raspberry Pi 3B+ the team developed a system that is able to crop, zoom and send the footage from the camera to an user. Moreover the system can fix its aim to a specific bearing or a specific coordintate. While doing so the software will compensate for the movement of the drone so the aim of the camera remains still. 
 
-**This is in booooold**
-
-_This is italic_
-
-`This is how we write code?`
-
-* First
-* Second
-
-1. One 
-2. Two
-
-> So this is some kind of quote??
-
-
-*** 
-This makes a line.
+For more information concerning the system and the project, please read the [bachelor thesis report](https://gurka.se/).
