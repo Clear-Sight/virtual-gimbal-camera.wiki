@@ -20,5 +20,5 @@ _This is italic_
 > So this is some kind of quote??
 
 
-*** This is just a line
-Or this?
+*** 
+This makes a line.
