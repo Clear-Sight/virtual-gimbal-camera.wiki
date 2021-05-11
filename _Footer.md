@@ -9,7 +9,7 @@
 
 _This is italic_
 
-`Is this quotes?`
+`This is how we write code?`
 
 * First
 * Second
